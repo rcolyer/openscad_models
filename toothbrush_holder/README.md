@@ -4,9 +4,9 @@
 
 This is a comprehensive wall-mounted toothbrush, toothpaste, and comb holder for a bathroom. There is a section on one corner designed for a Philips Sonicare as shown, with a wire-wrap on the side so there are no dangling wires at the sink.
 
-The wall-mount piece has three well-spaced recessed screw-holes, and a part that extends downward for durability of the mounting under downward forces. If you don't have a stud exactly where you want to mount it, then I'd recommend using some sturdy [drywall anchors](../drywall_anchors/).
+The wall-mount piece has three well-spaced recessed screw-holes, and a part that extends downward for durability of the mounting under downward forces. If you don't have a stud exactly where you want to mount it, then I'd recommend using some sturdy [drywall anchors](../drywall_anchors/README.md).
 
-The slots in the back are designed to fit [these combs](../ergonomic_hair_comb/).
+The slots in the back are designed to fit [these combs](../ergonomic_hair_comb/README.md).
 
 The holder conveniently lifts up off of the mount for ease of cleaning the holder in the sink, and then can be set down back over the mount. It should be a snug fit, but able to be removed and placed back for this purpose.
 

@@ -2,7 +2,7 @@
 
 ![Printed lever mounted on a door knob](images/door_lever2_printed.jpg)
 
-This is a customizable adapter to convert a round door knob into a door handle with a lever. It is a remix of my [previous design](../door_knob_lever/), but adapted to be overall thicker and sturdier, to render 10 times faster, and to be easily customized in the OpenSCAD customizer.
+This is a customizable adapter to convert a round door knob into a door handle with a lever. It is a remix of my [previous design](../door_knob_lever/README.md), but adapted to be overall thicker and sturdier, to render 10 times faster, and to be easily customized in the OpenSCAD customizer.
 
 As before this is a smooth ergonomic design, so depending on your computer it may take a few minutes to render.
 

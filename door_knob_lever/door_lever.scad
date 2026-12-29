@@ -10,10 +10,10 @@ use <threads.scad>  // Library at https://github.com/rcolyer/threads-scad
 sfn = 4;
 
 // Match this value very closely to the desired door knob.
-nom_knob_diam = 56.0;
+nom_knob_diam = 54.8;
 
 knob_width = 20;
-knob_thick = 3;
+knob_thick = 2;
 knob_smooth_rad = 1;
 
 bolt_nomdiam = 5;
@@ -21,12 +21,12 @@ bolt_nomlen = 12;
 
 bolt_compressby = 2;
 bolt_support_angle = 24;
-bolt_offset_out = 12;
+bolt_offset_out = 10;
 
-lever_intersect_angle1 = -23;
+lever_intersect_angle1 = -25;
 lever_intersect_angle2 = 40;
 lever_end_angle = -50;
-lever_circ1_diam = 60;
+lever_circ1_diam = 50;
 lever_circ2_diam = 100;
 set_lever_thick = 12;
 

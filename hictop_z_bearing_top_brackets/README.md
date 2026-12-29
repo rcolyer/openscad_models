@@ -4,7 +4,7 @@
 
 This is a printed-bearing stabilization upgrade for the brackets at the top of the Z-axis rods on the HICTOP Prusa i3, extruded aluminum version, and similar printers. The design is fully parameterized with OpenSCAD to facilitate adaptation to other printers.
 
-This is a remix of my [previous attempt at this](../hictop_z_top_brackets/), but improved to include a threaded bearing and with better stabilization of the smooth rods. I saw several designs for using 608 bearings, but it seems to me those do not hold the threaded rods stable because the 8mm threaded rods are 7.8mm in maximum extent, and it sits too loosely in the 608. This top bracket instead contains a printed bearing piece with internal threads to match the rod and a smooth external surface which spins freely but tightly in the bracket, with very little wobble. The tight grip on the threads of the rod then keeps the bearing piece securely in position vertically.
+This is a remix of my [previous attempt at this](../hictop_z_top_brackets/README.md), but improved to include a threaded bearing and with better stabilization of the smooth rods. I saw several designs for using 608 bearings, but it seems to me those do not hold the threaded rods stable because the 8mm threaded rods are 7.8mm in maximum extent, and it sits too loosely in the 608. This top bracket instead contains a printed bearing piece with internal threads to match the rod and a smooth external surface which spins freely but tightly in the bracket, with very little wobble. The tight grip on the threads of the rod then keeps the bearing piece securely in position vertically.
 
 This results in smoother and quieter prints.
 

@@ -46,13 +46,14 @@ This is a collection of selected models I've made with [OpenSCAD](https://opensc
 
 ## Customizing
 
-The models are parameterized. Open a `.scad` file in OpenSCAD and adjust the parameters in the OpenSCAD customizer, or edit the values at the top of the file.
+Many of the models are parameterized. Open a `.scad` file in OpenSCAD and adjust the parameters in the OpenSCAD customizer, or edit the values at the top of the file.
 
-Some models use my separately hosted libraries, as noted in their descriptions:
+Some models use my separately hosted libraries, as noted in their descriptions, such as:
 
 - [threads-scad](https://github.com/rcolyer/threads-scad): threading library, providing `threads.scad`
 - [plot-function](https://github.com/rcolyer/plot-function): function plotting library, providing `plot_function.scad`
 
 ## License
 
-These models are released with [CC0](LICENSE.txt) into the public domain.
+Except where otherwise indicated, these models are released with [CC0](LICENSE.txt) into the public domain.
+

@@ -2,7 +2,7 @@
 
 ![Close-up of a bracket installed on the printer](images/top_brackets_on_printer_zoomed.jpg)
 
-Update 2016-08-03: This one still works, but I instead now recommend using the [upgraded version with a printed bearing](../hictop_z_bearing_top_brackets/), which provides slightly better results.
+Update 2016-08-03: This one still works, but I instead now recommend using the [upgraded version with a printed bearing](../hictop_z_bearing_top_brackets/README.md), which provides slightly better results.
 
 This is a replacement part and stabilization upgrade for the brackets at the top of the Z-axis rods on the HICTOP Prusa i3 3DP-11 and similar printers. The design is fully parameterized with OpenSCAD to facilitate adaptation to other printers.
 

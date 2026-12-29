@@ -2,7 +2,7 @@
 
 ![Printed comb next to a standard-sized card](images/wallet_comb_printed.jpg)
 
-This novelty comb was inspired by a failed print. A comb failed while it was still very thin, and I saw that it still sort of worked. So I decided to adjust my [basic comb design](../basic_hair_comb/) to match the length and thickness of a standard credit card, so that it will fit into a wallet.
+This novelty comb was inspired by a failed print. A comb failed while it was still very thin, and I saw that it still sort of worked. So I decided to adjust my [basic comb design](../basic_hair_comb/README.md) to match the length and thickness of a standard credit card, so that it will fit into a wallet.
 
 Do you really need to be carrying a comb in your wallet? That's your business. I just thought it was a neat design, and it costs about 3 cents worth of plastic to print it.
 

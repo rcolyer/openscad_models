@@ -354,7 +354,7 @@ function AxialFunc1(z, ang) = let(
 function AxialFunc2(z, ang) = let(
     globe_z = z - globe_startheight,
     zcent = (z - (globe_height - globe_zrad)) *
-      (globe_height - globe_zrad) / (globe_height - globe_zrad - perimeter),
+      globe_zrad / (globe_zrad - perimeter),
     globe_r = globe_rrad*sqrt(1 - zcent*zcent/(globe_zrad*globe_zrad)),
     base_z = z - base_clipheight,
     base_r = base_radcent -
